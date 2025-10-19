@@ -1,0 +1,9 @@
+Cerinte
+Python 3.6+
+
+Nu sunt necesare pachete externe suplimentare
+
+Parametrii Liniei de Comanda
+--input - Fisierul cu jocurile de rezolvat
+
+--output - Fisierul pentru rezultate
